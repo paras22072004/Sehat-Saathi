@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --primary-color: #28a745;
+  --secondary-color: #218838;
+  --text-color: #333;
+  --card-bg: #ffffff;
+  --border-radius: 16px;
+  --box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ✅ Removed global body layout styles to avoid breaking other pages */
+
+.login-page-containerlo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e8f5e9, #ffffff);
+  padding: 20px;
+}
+
+/* Login card */
+.login-cardlo {
+  background: var(--card-bg);
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  padding: 40px 35px;
+  max-width: 420px;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-cardlo:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Branding */
+.login-brandinglo {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.login-brandinglo h2 {
+  color: var(--primary-color);
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.login-brandinglo p {
+  color: #555;
+  font-size: 15px;
+}
+
+/* Form */
+.login-formlo form {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-grouplo {
+  margin-bottom: 18px;
+}
+
+.input-grouplo label {
+  font-weight: 500;
+  color: var(--text-color);
+  margin-bottom: 5px;
+  display: block;
+}
+
+.input-grouplo input {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.input-grouplo input:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 4px rgba(40, 167, 69, 0.3);
+}
+
+/* Message */
+.login-messagelo {
+  text-align: center;
+  color: #e74c3c;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+/* Forgot password */
+.form-actionslo {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.forgot-passwordlo {
+  text-decoration: none;
+  color: var(--primary-color);
+  font-size: 14px;
+}
+
+.forgot-passwordlo:hover {
+  color: var(--secondary-color);
+}
+
+/* Login button */
+.login-btnlo {
+  background: var(--primary-color);
+  border: none;
+  color: white;
+  padding: 12px 0;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.2s ease;
+  width: 100%;
+}
+
+.login-btnlo:hover {
+  background: var(--secondary-color);
+  transform: scale(1.03);
+}
+
+/* Signup link */
+.signup-linklo {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+.signup-linklo p {
+  color: #555;
+}
+
+.signup-linklo a {
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.signup-linklo a:hover {
+  color: var(--secondary-color);
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .login-cardlo {
+    padding: 30px 20px;
+  }
+
+  .login-brandinglo h2 {
+    font-size: 24px;
+  }
+
+  .login-btnlo {
+    font-size: 15px;
+  }
+}

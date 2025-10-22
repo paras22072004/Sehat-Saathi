@@ -1,0 +1,106 @@
+[
+  {
+    "id": "viral_fever",
+    "illness_name": "Viral Fever (वायरल बुखार)",
+    "keywords": ["bukhar", "fever", "tapman", "garam", "बुखार", "तापमान", "thakan", "tiredness", "kamzori", "weakness", "sust", "थकान", "कमजोरी", "सुस्ती", "sardard", "headache", "सरदर्द"],
+    "precaution": "खूब पानी पिएं, आराम करें, हल्का खाना खाएं, और तापमान नियमित जांचें।",
+    "doctor_needed": "हाँ, अगर 2 दिन में ठीक न हो या तेज बुखार हो तो।",
+    "severity": "Moderate"
+  },
+  {
+    "id": "common_cold",
+    "illness_name": "Common Cold (सामान्य सर्दी-जुकाम)",
+    "keywords": ["khansi", "cough", "khasna", "खांसी", "jukam", "cold", "sardi", "naak behna", "जुकाम", "सर्दी"],
+    "precaution": "गर्म पानी पिएं, गरारे करें, भाप लें, और धूल से बचें।",
+    "doctor_needed": "नहीं, अगर ज़्यादा गंभीर न हो तो।",
+    "severity": "Normal"
+  },
+  {
+    "id": "food_poisoning",
+    "illness_name": "Food Poisoning (फ़ूड पॉइज़निंग)",
+    "keywords": ["ulti", "vomiting", "vomit", "कै", "dast", "loose motion", "diarrhea", "दस्त", "pet dard", "stomach ache", "पेट दर्द"],
+    "precaution": "ORS या नींबू पानी पिएं, साफ खाना खाएं, और तुरंत डॉक्टर से मिलें।",
+    "doctor_needed": "हाँ, तुरंत।",
+    "severity": "Serious"
+  },
+  {
+    "id": "stomach_issue",
+    "illness_name": "Stomach Problem (पेट की समस्या)",
+    "keywords": ["pet dard", "stomach ache", "पेट दर्द", "gas", "acidity", "गैस", "एसिडिटी"],
+    "precaution": "हल्का भोजन करें, मसालेदार चीज़ें न खाएं, और उबला हुआ पानी पिएं।",
+    "doctor_needed": "हाँ, अगर दर्द लगातार रहे तो।",
+    "severity": "Moderate"
+  },
+  {
+    "id": "dehydration",
+    "illness_name": "Dehydration (पानी की कमी)",
+    "keywords": ["pyas", "pani", "thakan", "kamzori", "garmi", "घबराहट", "प्यास", "शरीर में पानी की कमी", "lightheaded", "मुँह सूखना", "चक्कर आना"],
+    "precaution": "ORS, नींबू पानी, और नारियल पानी पिएं। धूप में काम न करें।",
+    "doctor_needed": "हाँ, अगर बेहोशी या उल्टी हो तो।",
+    "severity": "Serious"
+  },
+  {
+    "id": "malaria",
+    "illness_name": "Malaria (मलेरिया)",
+    "keywords": ["bukhar", "fever", "kampi", "ठंड लगना", "malarial", "sardi bukhar", "mosquito", "machhar", "tharthar", "pasina", "malar"],
+    "precaution": "मच्छरदानी का उपयोग करें, पानी जमा न होने दें, और डॉक्टर से टेस्ट कराएं।",
+    "doctor_needed": "हाँ, तुरंत ब्लड टेस्ट कराएं।",
+    "severity": "Serious"
+  },
+  {
+    "id": "anemia",
+    "illness_name": "Anemia (खून की कमी)",
+    "keywords": ["kamzori", "weakness", "चक्कर", "थकान", "थोड़ी मेहनत में थकना", "pale skin", "चक्कर आना"],
+    "precaution": "हरी सब्जियां, गुड़, और आयरन युक्त भोजन खाएं।",
+    "doctor_needed": "हाँ, ब्लड टेस्ट की सलाह दी जाती है।",
+    "severity": "Moderate"
+  },
+  {
+    "id": "skin_infection",
+    "illness_name": "Skin Infection (त्वचा संक्रमण)",
+    "keywords": ["khujli", "daag", "dhabbe", "infection", "खुजली", "फोड़ा", "चर्म रोग", "itching", "rashes", "pimple"],
+    "precaution": "त्वचा को साफ रखें, गीले कपड़े न पहनें, और एंटीसेप्टिक लगाएं।",
+    "doctor_needed": "हाँ, अगर संक्रमण फैल रहा हो।",
+    "severity": "Moderate"
+  },
+  {
+    "id": "maternal_health",
+    "illness_name": "Maternal Health (गर्भावस्था स्वास्थ्य)",
+    "keywords": ["pregnancy", "garbh", "गर्भावस्था", "delivery", "mahila", "mahilao", "blood pressure", "baby movement"],
+    "precaution": "नियमित जांच करवाएं, पोष्टिक भोजन लें, और डॉक्टर की सलाह मानें।",
+    "doctor_needed": "हाँ, नियमित जांच आवश्यक है।",
+    "severity": "Important"
+  },
+  {
+    "id": "water_borne_disease",
+    "illness_name": "Water-Borne Disease (पानी से फैलने वाली बीमारियाँ)",
+    "keywords": ["दस्त", "vomiting", "ganda pani", "pani se", "infection", "typhoid", "cholera"],
+    "precaution": "साफ और उबला हुआ पानी पिएं, खुले में शौच न करें।",
+    "doctor_needed": "हाँ, तुरंत सलाह लें।",
+    "severity": "Serious"
+  },
+  {
+    "id": "menstrual_pain",
+    "illness_name": "Menstrual Pain (मासिक धर्म दर्द)",
+    "keywords": ["period", "dard", "pet dard", "cramps", "मासिक", "पेट दर्द", "bleeding"],
+    "precaution": "गर्म पानी की थैली का उपयोग करें, आराम करें और पर्याप्त पानी पिएं।",
+    "doctor_needed": "नहीं, अगर दर्द बहुत ज़्यादा न हो।",
+    "severity": "Normal"
+  },
+  {
+    "id": "typhoid",
+    "illness_name": "Typhoid (टाइफाइड)",
+    "keywords": ["high fever", "उच्च बुखार", "pet dard", "sust", "kamzori", "thakan", "vomit", "उल्टी", "diarrhea"],
+    "precaution": "साफ पानी और हल्का भोजन करें, तुरंत जांच करवाएं।",
+    "doctor_needed": "हाँ, तुरंत।",
+    "severity": "Serious"
+  },
+  {
+    "id": "minor_injury",
+    "illness_name": "Minor Injury (हल्की चोट)",
+    "keywords": ["cut", "chot", "bleeding", "खून", "घाव", "injury", "pain", "wound"],
+    "precaution": "घाव को साफ करें, एंटीसेप्टिक लगाएं और पट्टी बांधें।",
+    "doctor_needed": "हाँ, अगर खून रुक न रहा हो।",
+    "severity": "Normal"
+  }
+]
