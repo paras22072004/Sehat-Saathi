@@ -5,7 +5,7 @@ import './SymptomChecker.css';
 const speakResponse = (response) => {
   if ('speechSynthesis' in window && response) {
     window.speechSynthesis.cancel(); // पहले से चल रही आवाज को रोकें
-    const textToSpeak = `AI के अनुसार, संभावित कारण है ${response.possibleCauses}. सलाह है कि ${response.homeRemedies}`;
+    const textToSpeak = `hamare  अनुसार, संभावित कारण है ${response.possibleCauses}. सलाह है कि ${response.homeRemedies}`;
     const utterance = new SpeechSynthesisUtterance(textToSpeak);
     utterance.lang = 'hi-IN'; // भाषा को हिंदी पर सेट करें
     utterance.rate = 0.95; // बोलने की गति
